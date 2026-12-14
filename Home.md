@@ -9,4 +9,4 @@ Welcome to the **Car_Race** wiki — a 2D racing game built in Python (`pygame-c
 ## Guides
 - [How to Play & Controls](How-to-Play-&-Controls) — installation, controls, and garage progression.
 - [Visual Modding (`assets/`)](Visual-Modding) — how to create and swap `.png` graphics in `assets/`.
-- [Building from Source](Building-from-Source) — running from Python and packaging builds.
+
